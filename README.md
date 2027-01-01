@@ -8,9 +8,9 @@ Bench notes, pinouts, wiring diagrams and measurements for the Boeing 553 / Cate
 
 ## Varning
 
-Det här är en beskrivning av ett pågående bygge, inte en instruktion. Motorn har inte startats i projektet och saknar övervarvsskydd. Uppgifter kan vara fel. Mät själv.
+Hobbyprojekt under arbete. Motorn är inte startad i projektet och saknar övervarvsskydd. Fel kan förekomma. Mät själv innan du kopplar.
 
-*This describes work in progress and is not a guide. Values may be wrong. Measure everything yourself.*
+*Hobby project in progress. There may be errors. Measure before you connect anything.*
 
 ## Innehåll
 
