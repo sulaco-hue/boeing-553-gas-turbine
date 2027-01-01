@@ -36,8 +36,8 @@ const byte UTGANG2 = 10;              // Styrs av Timer1, får inte bytas
 const float PULSER_N2 = 26.0;
 const float PULSER_N7 = 43.0;
 
-// Testlådans N7-räknare har 8,000 MHz och bör räkna med 48 pulser per varv.
-// Den visar då ca 10 % lägre än utgående axel. Inte provat ännu.
+// Testlådans N7-räknare har 8,000 MHz och räknar med 48 pulser per varv
+// (provat 2027-01-01). Den visar då ca 10 % lägre än utgående axel.
 const float LADA_N7 = 48.0;
 
 // Lådans N2-display saknar entalssiffran: 2308 r/min visas som 230 (provat 2027-01-01).
