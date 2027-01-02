@@ -17,6 +17,7 @@ Det här är ett hobbyprojekt och det är inte klart. Vi har inte startat motorn
 - `index.html` – hela webbsidan
 - `img/` – egna bilder
 - `arduino/varvtalspulser/` – program som ersätter varvtalsgivarna vid bänkprov
+- `arduino/bankprov/` – program för hela bänkprovet, varvtal och gas
 
 Typsnittet Overpass har egen licens, se `overpass-LICENSE.txt`.
 
